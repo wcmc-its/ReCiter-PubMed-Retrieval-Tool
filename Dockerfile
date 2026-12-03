@@ -1,7 +1,6 @@
 #FROM adoptopenjdk/openjdk11:alpine-jre
 FROM amazoncorretto:17.0.21-alpine
-
-RUN mkdir -p /app
+RUN apk upgrade --no-cache zlib && mkdir -p /app
 WORKDIR /app
 ARG JAR_FILE=target/*.jar
 COPY ${JAR_FILE} /app/app.jar
