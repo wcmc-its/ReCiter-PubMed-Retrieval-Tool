@@ -10,7 +10,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.0.8</version>
+        <version>4.0.10</version>
     </parent>
 
     <properties>
@@ -83,6 +83,7 @@
             <groupId>org.jsmart</groupId>
             <artifactId>zerocode-tdd</artifactId>
             <version>1.3.28</version>
+            <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.springframework.retry</groupId>

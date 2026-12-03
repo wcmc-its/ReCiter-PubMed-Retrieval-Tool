@@ -1,4 +1,7 @@
-FROM amazoncorretto:21-alpine
+FROM amazoncorretto:21.0.13-alpine
+
+# Patch zlib (CVE-2026-4738)
+RUN apk update && apk upgrade --no-cache zlib
 
 RUN mkdir -p /app
 WORKDIR /app
